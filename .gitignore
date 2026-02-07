@@ -1,0 +1,5 @@
+.DS_Store
+*.log
+.idea/
+.vscode/settings.json
+.kimi/sessions/
